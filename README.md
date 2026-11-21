@@ -17,6 +17,13 @@ _Estas instrucciones están [disponibles en español](./README.es.md)._
 
 _Financial metrics dashboard with a React + TypeScript frontend and a FastAPI backend._
 
+## Project handover
+
+- [Product and data flow](./memory-bank/product.md)
+- [Architecture and API](./memory-bank/architecture.md)
+- [Development, testing, and file guide](./memory-bank/development.md)
+- [Agent rules](./.agents/rules/project.md) and [verification trail](./verification.md)
+
 ## Recommended steps
 
 1. Fork this repository to your account.

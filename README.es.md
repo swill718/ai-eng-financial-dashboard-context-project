@@ -17,6 +17,13 @@ _These instructions are [available in English](./README.md)._
 
 _Dashboard de métricas financieras con frontend en React + TypeScript y backend en FastAPI._
 
+## Documentación del proyecto
+
+- [Producto y flujo de datos](./memory-bank/product.md)
+- [Arquitectura y API](./memory-bank/architecture.md)
+- [Desarrollo, pruebas y guía de archivos](./memory-bank/development.md)
+- [Reglas para agentes](./.agents/rules/project.md) y [verificación](./verification.md)
+
 ## Pasos recomendados
 
 1. Haz un fork de este repositorio a tu cuenta.
